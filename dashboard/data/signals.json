@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-11-28T02:05:53.306464",
+  "generated_at": "2026-11-30T19:54:26.642713+00:00",
   "date": "2026-11-28",
   "stats": {
-    "total": 10,
-    "buy_signals": 10,
+    "total": 0,
+    "buy_signals": 0,
     "sell_signals": 0,
     "avg_confidence": 0.785,
     "avg_rr": 2.2,
-    "win_rate": 0.48,
-    "active_positions": 10,
-    "daily_pnl": -0.0455
+    "win_rate": 0.533,
+    "active_positions": 0,
+    "daily_pnl": 0.2814
   },
   "eod": {
-    "tp_hit": 24,
-    "sl_hit": 26,
-    "open": 10,
-    "cumulative_pnl": -0.0455
+    "tp_hit": 32,
+    "sl_hit": 28,
+    "open": 0,
+    "cumulative_pnl": 0.2814
   },
   "signals": [
     {
@@ -48,9 +48,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-11-27T17:35:51.782338",
-      "last_seen": "2026-11-28T02:05:53.306464"
+      "last_seen": "2026-11-28T02:05:53.306464",
+      "current_price": 412.66,
+      "current_price_time": "2026-11-30T19:54:26.642713+00:00",
+      "exit_price": 412.66,
+      "exit_date": "2026-11-30T19:54:26.642713+00:00",
+      "pnl_pct": 3.07,
+      "pnl_pct_live": 3.07
     },
     {
       "ticker": "PLTR",
@@ -82,13 +88,16 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-11-27T22:17:35.870885",
       "last_seen": "2026-11-27T22:17:35.871436",
-      "current_price": 172.25,
-      "current_price_time": "2026-11-28T00:32:09.147308+00:00",
-      "pnl_pct_live": 0.0,
-      "progression_pct": 0.0
+      "current_price": 171.29,
+      "current_price_time": "2026-11-30T19:54:26.642713+00:00",
+      "pnl_pct_live": -0.56,
+      "progression_pct": 0.0,
+      "exit_price": 171.29,
+      "exit_date": "2026-11-30T19:54:26.642713+00:00",
+      "pnl_pct": -0.56
     },
     {
       "ticker": "VRTX",
@@ -120,9 +129,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-11-27T17:35:51.782350",
-      "last_seen": "2026-11-28T02:05:53.306464"
+      "last_seen": "2026-11-28T02:05:53.306464",
+      "current_price": 519.97,
+      "current_price_time": "2026-11-30T19:54:26.642713+00:00",
+      "exit_price": 519.97,
+      "exit_date": "2026-11-30T19:54:26.642713+00:00",
+      "pnl_pct": -2.81,
+      "pnl_pct_live": -2.81
     },
     {
       "ticker": "TXN",
@@ -154,9 +169,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-11-28T00:44:44.568083",
-      "last_seen": "2026-11-28T00:44:44.568599"
+      "last_seen": "2026-11-28T00:44:44.568599",
+      "current_price": 288.37,
+      "current_price_time": "2026-11-30T19:54:26.642713+00:00",
+      "exit_price": 288.37,
+      "exit_date": "2026-11-30T19:54:26.642713+00:00",
+      "pnl_pct": 2.33,
+      "pnl_pct_live": 2.33
     },
     {
       "ticker": "MU",
@@ -184,9 +205,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-11-27T17:35:51.782355",
-      "last_seen": "2026-11-28T02:05:53.306464"
+      "last_seen": "2026-11-28T02:05:53.306464",
+      "current_price": 701.96,
+      "current_price_time": "2026-11-30T19:54:26.642713+00:00",
+      "exit_price": 701.96,
+      "exit_date": "2026-11-30T19:54:26.642713+00:00",
+      "pnl_pct": 9.82,
+      "pnl_pct_live": 9.82
     },
     {
       "ticker": "PINS",
@@ -214,9 +241,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-11-26T17:51:20.189653",
-      "last_seen": "2026-11-28T00:44:44.568599"
+      "last_seen": "2026-11-28T00:44:44.568599",
+      "current_price": 20.17,
+      "current_price_time": "2026-11-30T19:54:26.642713+00:00",
+      "exit_price": 20.17,
+      "exit_date": "2026-11-30T19:54:26.642713+00:00",
+      "pnl_pct": 2.44,
+      "pnl_pct_live": 2.44
     },
     {
       "ticker": "BNTX",
@@ -244,9 +277,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-11-26T22:33:00.119396",
-      "last_seen": "2026-11-28T00:44:44.568599"
+      "last_seen": "2026-11-28T00:44:44.568599",
+      "current_price": 92.41,
+      "current_price_time": "2026-11-30T19:54:26.642713+00:00",
+      "exit_price": 92.41,
+      "exit_date": "2026-11-30T19:54:26.642713+00:00",
+      "pnl_pct": 2.19,
+      "pnl_pct_live": 2.19
     },
     {
       "ticker": "PINS",
@@ -274,9 +313,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-11-27T02:21:30.620979",
-      "last_seen": "2026-11-28T02:05:53.306464"
+      "last_seen": "2026-11-28T02:05:53.306464",
+      "current_price": 20.17,
+      "current_price_time": "2026-11-30T19:54:26.642713+00:00",
+      "exit_price": 20.17,
+      "exit_date": "2026-11-30T19:54:26.642713+00:00",
+      "pnl_pct": 2.44,
+      "pnl_pct_live": 2.44
     },
     {
       "ticker": "ADI",
@@ -304,9 +349,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-11-26T17:51:20.189662",
-      "last_seen": "2026-11-28T00:44:44.568599"
+      "last_seen": "2026-11-28T00:44:44.568599",
+      "current_price": 355.23,
+      "current_price_time": "2026-11-30T19:54:26.642713+00:00",
+      "exit_price": 355.23,
+      "exit_date": "2026-11-30T19:54:26.642713+00:00",
+      "pnl_pct": 6.64,
+      "pnl_pct_live": 6.64
     },
     {
       "ticker": "LRCX",
@@ -334,9 +385,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-11-26T17:51:20.189664",
-      "last_seen": "2026-11-28T00:44:44.568599"
+      "last_seen": "2026-11-28T00:44:44.568599",
+      "current_price": 198.11,
+      "current_price_time": "2026-11-30T19:54:26.642713+00:00",
+      "exit_price": 198.11,
+      "exit_date": "2026-11-30T19:54:26.642713+00:00",
+      "pnl_pct": 7.13,
+      "pnl_pct_live": 7.13
     },
     {
       "ticker": "MU",
