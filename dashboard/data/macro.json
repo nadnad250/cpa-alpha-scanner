@@ -1,15 +1,13 @@
 {
   "risk_free_rate": 3.88,
-  "treasury_10y": 4.85,
-  "yield_curve": 0.25,
-  "vix": 26.8,
-  "dollar_index": 123.5978,
+  "treasury_10y": 4.94,
+  "yield_curve": 0.19,
+  "vix": 23.81,
+  "dollar_index": 123.9881,
   "unemployment": 4.1,
   "cpi_yoy": null,
-  "regime": "bearish",
-  "regime_score": -0.15,
-  "regime_reasons": [
-    "VIX élevé (26.8) — risk-off"
-  ],
-  "fetched_at": "2026-11-30T08:07:57.536864"
+  "regime": "neutral",
+  "regime_score": 0.0,
+  "regime_reasons": [],
+  "fetched_at": "2026-12-01T01:53:18.917538"
 }
