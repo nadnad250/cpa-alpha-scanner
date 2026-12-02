@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:51:44.751360",
+  "generated_at": "2026-12-02T14:02:20.671733",
   "date": "2026-12-02",
   "stats": {
     "total": 10,
@@ -170,7 +170,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-02T04:51:21.227989",
-      "last_seen": "2026-12-02T12:51:44.751360"
+      "last_seen": "2026-12-02T14:02:20.671733"
     },
     {
       "ticker": "DDOG",
@@ -204,7 +204,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-02T04:51:21.227992",
-      "last_seen": "2026-12-02T11:58:16.912802"
+      "last_seen": "2026-12-02T14:02:20.671733"
     },
     {
       "ticker": "CPRT",
@@ -238,7 +238,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-02T04:51:21.227974",
-      "last_seen": "2026-12-02T12:51:44.751360"
+      "last_seen": "2026-12-02T14:02:20.671733"
     },
     {
       "ticker": "OKTA",
@@ -272,7 +272,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-02T04:51:21.227986",
-      "last_seen": "2026-12-02T12:51:44.751360"
+      "last_seen": "2026-12-02T14:02:20.671733"
     },
     {
       "ticker": "ORLY",
