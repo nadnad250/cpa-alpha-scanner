@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-02T04:51:21.228747",
+  "generated_at": "2026-12-02T06:55:19.376348+00:00",
   "date": "2026-12-02",
   "stats": {
-    "total": 5,
-    "buy_signals": 3,
+    "total": 4,
+    "buy_signals": 2,
     "sell_signals": 2,
     "avg_confidence": 0.811,
     "avg_rr": 2.2,
-    "win_rate": 0.519,
-    "active_positions": 5,
-    "daily_pnl": 0.0615
+    "win_rate": 0.527,
+    "active_positions": 4,
+    "daily_pnl": 0.1113
   },
   "eod": {
-    "tp_hit": 28,
+    "tp_hit": 29,
     "sl_hit": 26,
-    "open": 5,
-    "cumulative_pnl": 0.0615
+    "open": 4,
+    "cumulative_pnl": 0.1113
   },
   "signals": [
     {
@@ -44,9 +44,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-11-30T20:27:33.005816",
-      "last_seen": "2026-12-02T04:51:21.228747"
+      "last_seen": "2026-12-02T04:51:21.228747",
+      "current_price": 732.0,
+      "current_price_time": "2026-12-02T06:55:19.376348+00:00",
+      "exit_price": 732.0,
+      "exit_date": "2026-12-02T06:55:19.376348+00:00",
+      "pnl_pct": 4.98,
+      "pnl_pct_live": 4.98
     },
     {
       "ticker": "MRVL",
@@ -80,7 +86,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-02T04:51:21.227989",
-      "last_seen": "2026-12-02T04:51:21.228747"
+      "last_seen": "2026-12-02T04:51:21.228747",
+      "current_price": 153.83,
+      "current_price_time": "2026-12-02T06:55:19.376348+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "DDOG",
@@ -114,7 +124,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-02T04:51:21.227992",
-      "last_seen": "2026-12-02T04:51:21.228747"
+      "last_seen": "2026-12-02T04:51:21.228747",
+      "current_price": 184.84,
+      "current_price_time": "2026-12-02T06:55:19.376348+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "CPRT",
@@ -148,7 +162,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-02T04:51:21.227974",
-      "last_seen": "2026-12-02T04:51:21.228747"
+      "last_seen": "2026-12-02T04:51:21.228747",
+      "current_price": 30.25,
+      "current_price_time": "2026-12-02T06:55:19.376348+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "OKTA",
@@ -182,7 +200,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-02T04:51:21.227986",
-      "last_seen": "2026-12-02T04:51:21.228747"
+      "last_seen": "2026-12-02T04:51:21.228747",
+      "current_price": 206.6,
+      "current_price_time": "2026-12-02T06:55:19.376348+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "KDP",
