@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-03T09:18:41.992326",
+  "generated_at": "2026-12-03T16:02:25.940790",
   "date": "2026-12-03",
   "stats": {
-    "total": 8,
+    "total": 10,
     "buy_signals": 4,
-    "sell_signals": 4,
-    "avg_confidence": 0.813,
+    "sell_signals": 6,
+    "avg_confidence": 0.844,
     "avg_rr": 2.2,
     "win_rate": 0.62,
-    "active_positions": 8,
+    "active_positions": 10,
     "daily_pnl": 0.3043
   },
   "eod": {
     "tp_hit": 31,
     "sl_hit": 19,
-    "open": 8,
+    "open": 10,
     "cumulative_pnl": 0.3043
   },
   "signals": [
@@ -147,6 +147,40 @@
       "last_seen": "2026-12-03T09:18:41.992326"
     },
     {
+      "ticker": "ANSS",
+      "action": "STRONG_SELL",
+      "price": 10.42,
+      "take_profit": 9.73,
+      "stop_loss": 10.73,
+      "upside_pct": 6.6,
+      "confidence": 0.99,
+      "score": -1.0,
+      "risk_reward": 2.2,
+      "kelly_position": 0.12,
+      "cpa_alpha": null,
+      "ml_proba_up": null,
+      "sector": "—",
+      "universe": "NASDAQ100",
+      "primary_reason": "Cassure ORB baissière (RVOL 3.3x, -VWAP) +gap",
+      "secondary_reasons": [
+        "RVOL 3.3x",
+        "VWAP en-dessous",
+        "Gap -4.5%"
+      ],
+      "risk_flags": [],
+      "intrinsic_value": 9.73,
+      "value_gap": null,
+      "factor_premia": null,
+      "mean_reversion": null,
+      "info_flow": null,
+      "news_score": null,
+      "top_news_title": null,
+      "top_news_url": null,
+      "status": "open",
+      "issued_at": "2026-12-03T16:02:25.939905",
+      "last_seen": "2026-12-03T16:02:25.940790"
+    },
+    {
       "ticker": "MDB",
       "action": "STRONG_SELL",
       "price": 270.99,
@@ -179,6 +213,40 @@
       "status": "open",
       "issued_at": "2026-12-03T09:18:41.991694",
       "last_seen": "2026-12-03T09:18:41.992326"
+    },
+    {
+      "ticker": "CTAS",
+      "action": "STRONG_SELL",
+      "price": 215.02,
+      "take_profit": 204.06,
+      "stop_loss": 220.0,
+      "upside_pct": 5.1,
+      "confidence": 0.945,
+      "score": -0.894,
+      "risk_reward": 2.2,
+      "kelly_position": 0.12,
+      "cpa_alpha": null,
+      "ml_proba_up": null,
+      "sector": "—",
+      "universe": "NASDAQ100",
+      "primary_reason": "Cassure ORB baissière (RVOL 3.3x, -VWAP) +gap",
+      "secondary_reasons": [
+        "RVOL 3.3x",
+        "VWAP en-dessous",
+        "Gap -3.2%"
+      ],
+      "risk_flags": [],
+      "intrinsic_value": 204.06,
+      "value_gap": null,
+      "factor_premia": null,
+      "mean_reversion": null,
+      "info_flow": null,
+      "news_score": null,
+      "top_news_title": null,
+      "top_news_url": null,
+      "status": "open",
+      "issued_at": "2026-12-03T16:02:25.939916",
+      "last_seen": "2026-12-03T16:02:25.940790"
     },
     {
       "ticker": "CPRT",
