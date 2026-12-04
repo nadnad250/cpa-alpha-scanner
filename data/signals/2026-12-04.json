@@ -159,5 +159,28 @@
     "ml_proba_up": null,
     "risk_reward": 2.2,
     "primary_reason": "Cassure ORB baissière (RVOL 1.6x, -VWAP) +gap"
+  },
+  {
+    "ticker": "NVDA",
+    "action": "STRONG_SELL",
+    "entry_price": 138.6300048828125,
+    "stop_loss": 141.11000061035156,
+    "take_profit": 133.17401428222655,
+    "score": -0.8097555964650529,
+    "confidence": 0.9091461284976474,
+    "universe": "NASDAQ100",
+    "issued_at": "2026-12-04T23:27:36.653812",
+    "horizon_days": 1,
+    "horizon_hours": 24,
+    "status": "open",
+    "exit_price": null,
+    "exit_date": null,
+    "pnl_pct": null,
+    "max_favorable": null,
+    "max_adverse": null,
+    "sector": "",
+    "ml_proba_up": null,
+    "risk_reward": 2.2,
+    "primary_reason": "Cassure ORB baissière (RVOL 7.2x, -VWAP) +gap"
   }
 ]
