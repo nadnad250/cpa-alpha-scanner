@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-03T20:15:04.024297",
+  "generated_at": "2026-12-04T06:53:24.672902+00:00",
   "date": "2026-12-03",
   "stats": {
-    "total": 10,
-    "buy_signals": 5,
-    "sell_signals": 5,
+    "total": 4,
+    "buy_signals": 1,
+    "sell_signals": 3,
     "avg_confidence": 0.857,
     "avg_rr": 2.2,
-    "win_rate": 0.62,
-    "active_positions": 10,
-    "daily_pnl": 0.3043
+    "win_rate": 0.625,
+    "active_positions": 4,
+    "daily_pnl": 0.3794
   },
   "eod": {
-    "tp_hit": 31,
-    "sl_hit": 19,
-    "open": 10,
-    "cumulative_pnl": 0.3043
+    "tp_hit": 35,
+    "sl_hit": 21,
+    "open": 4,
+    "cumulative_pnl": 0.3794
   },
   "signals": [
     {
@@ -50,7 +50,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-03T20:15:04.023436",
-      "last_seen": "2026-12-03T20:15:04.024297"
+      "last_seen": "2026-12-03T20:15:04.024297",
+      "current_price": 164.46,
+      "current_price_time": "2026-12-04T06:53:24.672902+00:00",
+      "pnl_pct_live": -1.41,
+      "progression_pct": -47.0
     },
     {
       "ticker": "MRVL",
@@ -78,9 +82,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-02T04:51:21.227989",
-      "last_seen": "2026-12-03T09:18:41.992326"
+      "last_seen": "2026-12-03T09:18:41.992326",
+      "current_price": 161.45,
+      "current_price_time": "2026-12-04T06:53:24.672902+00:00",
+      "exit_price": 161.45,
+      "exit_date": "2026-12-04T06:53:24.672902+00:00",
+      "pnl_pct": 4.95,
+      "pnl_pct_live": 4.95
     },
     {
       "ticker": "OKTA",
@@ -112,9 +122,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "tp_hit",
       "issued_at": "2026-12-03T09:18:41.991707",
-      "last_seen": "2026-12-03T09:18:41.992326"
+      "last_seen": "2026-12-03T09:18:41.992326",
+      "current_price": 232.09,
+      "current_price_time": "2026-12-04T06:53:24.672902+00:00",
+      "exit_price": 224.17,
+      "exit_date": "2026-12-04T06:53:24.672902+00:00",
+      "pnl_pct": 6.6,
+      "pnl_pct_live": 6.6
     },
     {
       "ticker": "DDOG",
@@ -142,9 +158,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-02T04:51:21.227992",
-      "last_seen": "2026-12-03T09:18:41.992326"
+      "last_seen": "2026-12-03T09:18:41.992326",
+      "current_price": 190.62,
+      "current_price_time": "2026-12-04T06:53:24.672902+00:00",
+      "exit_price": 190.62,
+      "exit_date": "2026-12-04T06:53:24.672902+00:00",
+      "pnl_pct": 3.13,
+      "pnl_pct_live": 3.13
     },
     {
       "ticker": "DOCU",
@@ -176,9 +198,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "sl_hit",
       "issued_at": "2026-12-03T09:18:41.991712",
-      "last_seen": "2026-12-03T09:18:41.992326"
+      "last_seen": "2026-12-03T09:18:41.992326",
+      "current_price": 76.68,
+      "current_price_time": "2026-12-04T06:53:24.672902+00:00",
+      "exit_price": 78.66,
+      "exit_date": "2026-12-04T06:53:24.672902+00:00",
+      "pnl_pct": -3.0,
+      "pnl_pct_live": -3.0
     },
     {
       "ticker": "ANSS",
@@ -212,14 +240,18 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-03T16:02:25.939905",
-      "last_seen": "2026-12-03T16:02:25.940790"
+      "last_seen": "2026-12-03T16:02:25.940790",
+      "current_price": 10.45,
+      "current_price_time": "2026-12-04T06:53:24.672902+00:00",
+      "pnl_pct_live": -0.29,
+      "progression_pct": -9.7
     },
     {
       "ticker": "MDB",
       "action": "STRONG_SELL",
       "price": 270.99,
       "take_profit": 253.1,
-      "stop_loss": 279.12,
+      "stop_loss": 266.5175,
       "upside_pct": 6.6,
       "confidence": 0.99,
       "score": -1.0,
@@ -246,7 +278,12 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-03T09:18:41.991694",
-      "last_seen": "2026-12-03T09:18:41.992326"
+      "last_seen": "2026-12-03T09:18:41.992326",
+      "current_price": 260.07,
+      "current_price_time": "2026-12-04T06:53:24.672902+00:00",
+      "pnl_pct_live": 4.03,
+      "trail_level": 2,
+      "progression_pct": 61.0
     },
     {
       "ticker": "CTAS",
@@ -280,7 +317,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-03T16:02:25.939916",
-      "last_seen": "2026-12-03T16:02:25.940790"
+      "last_seen": "2026-12-03T16:02:25.940790",
+      "current_price": 218.43,
+      "current_price_time": "2026-12-04T06:53:24.672902+00:00",
+      "pnl_pct_live": -1.59,
+      "progression_pct": -68.5
     },
     {
       "ticker": "CPRT",
@@ -308,9 +349,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-02T04:51:21.227974",
-      "last_seen": "2026-12-03T09:18:41.992326"
+      "last_seen": "2026-12-03T09:18:41.992326",
+      "current_price": 27.78,
+      "current_price_time": "2026-12-04T06:53:24.672902+00:00",
+      "exit_price": 27.78,
+      "exit_date": "2026-12-04T06:53:24.672902+00:00",
+      "pnl_pct": 8.17,
+      "pnl_pct_live": 8.17
     },
     {
       "ticker": "OKTA",
@@ -338,9 +385,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-02T04:51:21.227986",
-      "last_seen": "2026-12-03T09:18:41.992326"
+      "last_seen": "2026-12-03T09:18:41.992326",
+      "current_price": 232.09,
+      "current_price_time": "2026-12-04T06:53:24.672902+00:00",
+      "exit_price": 232.09,
+      "exit_date": "2026-12-04T06:53:24.672902+00:00",
+      "pnl_pct": -12.34,
+      "pnl_pct_live": -12.34
     },
     {
       "ticker": "TSLA",
