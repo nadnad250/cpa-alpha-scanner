@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:19:37.968154",
+  "generated_at": "2026-12-08T05:49:55.415807",
   "date": "2026-12-08",
   "stats": {
     "total": 10,
@@ -56,7 +56,7 @@
       "stop_loss": 24.75,
       "upside_pct": 3.7,
       "confidence": 0.81,
-      "score": 0.577,
+      "score": 0.5771,
       "risk_reward": 2.2,
       "kelly_position": 0.1,
       "cpa_alpha": null,
@@ -80,7 +80,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-07T20:57:17.399916",
-      "last_seen": "2026-12-08T05:19:37.968154"
+      "last_seen": "2026-12-08T05:49:55.415807"
     },
     {
       "ticker": "CHTR",
@@ -114,7 +114,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-07T20:57:17.399938",
-      "last_seen": "2026-12-08T05:19:37.968154"
+      "last_seen": "2026-12-08T05:49:55.415807"
     },
     {
       "ticker": "NVDA",
