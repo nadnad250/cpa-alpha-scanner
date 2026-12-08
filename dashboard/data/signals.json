@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:59:28.869423",
+  "generated_at": "2026-12-08T05:19:37.968154",
   "date": "2026-12-08",
   "stats": {
     "total": 10,
@@ -80,7 +80,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-07T20:57:17.399916",
-      "last_seen": "2026-12-08T03:59:28.869423"
+      "last_seen": "2026-12-08T05:19:37.968154"
     },
     {
       "ticker": "CHTR",
@@ -114,7 +114,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-07T20:57:17.399938",
-      "last_seen": "2026-12-08T03:59:28.869423"
+      "last_seen": "2026-12-08T05:19:37.968154"
     },
     {
       "ticker": "NVDA",
