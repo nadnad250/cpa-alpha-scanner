@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:09:48.607973",
+  "generated_at": "2026-12-09T02:01:50.756586",
   "date": "2026-12-09",
   "stats": {
     "total": 8,
@@ -50,7 +50,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-08T19:41:09.238780",
-      "last_seen": "2026-12-09T01:09:48.607973"
+      "last_seen": "2026-12-09T02:01:50.756586"
     },
     {
       "ticker": "VRSK",
@@ -84,7 +84,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-09T00:16:58.720571",
-      "last_seen": "2026-12-09T01:09:48.607973"
+      "last_seen": "2026-12-09T02:01:50.756586"
     },
     {
       "ticker": "CMCSA",
@@ -118,7 +118,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-07T20:57:17.399916",
-      "last_seen": "2026-12-09T01:09:48.607973"
+      "last_seen": "2026-12-09T02:01:50.756586"
     },
     {
       "ticker": "CHTR",
@@ -152,7 +152,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-07T20:57:17.399938",
-      "last_seen": "2026-12-09T01:09:48.607973"
+      "last_seen": "2026-12-09T02:01:50.756586"
     },
     {
       "ticker": "RBLX",
