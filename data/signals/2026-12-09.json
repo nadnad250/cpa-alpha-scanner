@@ -21,5 +21,28 @@
     "ml_proba_up": null,
     "risk_reward": 2.2,
     "primary_reason": "Cassure ORB haussière (RVOL 2.9x, +VWAP)"
+  },
+  {
+    "ticker": "SNPS",
+    "action": "STRONG_BUY",
+    "entry_price": 420.239990234375,
+    "stop_loss": 407.63279052734373,
+    "take_profit": 447.9758295898437,
+    "score": 0.5681968567388125,
+    "confidence": 0.8064836641139954,
+    "universe": "NASDAQ100",
+    "issued_at": "2026-12-09T02:57:24.403962",
+    "horizon_days": 1,
+    "horizon_hours": 24,
+    "status": "open",
+    "exit_price": null,
+    "exit_date": null,
+    "pnl_pct": null,
+    "max_favorable": null,
+    "max_adverse": null,
+    "sector": "",
+    "ml_proba_up": null,
+    "risk_reward": 2.2,
+    "primary_reason": "Cassure ORB haussière (RVOL 1.5x, +VWAP) +gap"
   }
 ]

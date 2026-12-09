@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-09T02:01:50.756586",
+  "generated_at": "2026-12-09T02:57:24.404585",
   "date": "2026-12-09",
   "stats": {
-    "total": 8,
-    "buy_signals": 6,
+    "total": 9,
+    "buy_signals": 7,
     "sell_signals": 2,
-    "avg_confidence": 0.835,
+    "avg_confidence": 0.832,
     "avg_rr": 2.2,
     "win_rate": 0.56,
-    "active_positions": 8,
+    "active_positions": 9,
     "daily_pnl": 0.1746
   },
   "eod": {
     "tp_hit": 28,
     "sl_hit": 22,
-    "open": 8,
+    "open": 9,
     "cumulative_pnl": 0.1746
   },
   "signals": [
@@ -187,6 +187,40 @@
       "status": "open",
       "issued_at": "2026-12-08T19:41:09.238788",
       "last_seen": "2026-12-08T19:41:09.239573"
+    },
+    {
+      "ticker": "SNPS",
+      "action": "STRONG_BUY",
+      "price": 420.24,
+      "take_profit": 447.98,
+      "stop_loss": 407.63,
+      "upside_pct": 6.6,
+      "confidence": 0.806,
+      "score": 0.5682,
+      "risk_reward": 2.2,
+      "kelly_position": 0.1,
+      "cpa_alpha": null,
+      "ml_proba_up": null,
+      "sector": "—",
+      "universe": "NASDAQ100",
+      "primary_reason": "Cassure ORB haussière (RVOL 1.5x, +VWAP) +gap",
+      "secondary_reasons": [
+        "RVOL 1.5x",
+        "VWAP au-dessus",
+        "Gap +0.3%"
+      ],
+      "risk_flags": [],
+      "intrinsic_value": 447.98,
+      "value_gap": null,
+      "factor_premia": null,
+      "mean_reversion": null,
+      "info_flow": null,
+      "news_score": null,
+      "top_news_title": null,
+      "top_news_url": null,
+      "status": "open",
+      "issued_at": "2026-12-09T02:57:24.403962",
+      "last_seen": "2026-12-09T02:57:24.404585"
     },
     {
       "ticker": "NVDA",
