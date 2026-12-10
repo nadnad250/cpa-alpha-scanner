@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:11:17.167116",
+  "generated_at": "2026-12-10T08:28:14.780382",
   "date": "2026-12-10",
   "stats": {
     "total": 10,
@@ -110,7 +110,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-09T22:41:10.842324",
-      "last_seen": "2026-12-10T07:11:17.167116"
+      "last_seen": "2026-12-10T08:28:14.780382"
     },
     {
       "ticker": "CHTR",
@@ -298,7 +298,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-09T22:41:10.842322",
-      "last_seen": "2026-12-10T07:11:17.167116"
+      "last_seen": "2026-12-10T08:28:14.780382"
     },
     {
       "ticker": "NET",
@@ -332,7 +332,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-09T22:41:10.842326",
-      "last_seen": "2026-12-10T07:11:17.167116"
+      "last_seen": "2026-12-10T08:28:14.780382"
     },
     {
       "ticker": "TSLA",
