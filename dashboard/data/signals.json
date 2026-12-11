@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:42:06.364142",
+  "generated_at": "2026-12-11T09:49:49.730269",
   "date": "2026-12-11",
   "stats": {
     "total": 9,
@@ -277,12 +277,12 @@
     {
       "ticker": "AVGO",
       "action": "SELL",
-      "price": 322.22,
-      "take_profit": 300.95,
-      "stop_loss": 331.89,
+      "price": 322.25,
+      "take_profit": 300.98,
+      "stop_loss": 331.92,
       "upside_pct": 6.6,
       "confidence": 0.734,
-      "score": -0.3986,
+      "score": -0.3987,
       "risk_reward": 2.2,
       "kelly_position": 0.08,
       "cpa_alpha": null,
@@ -296,7 +296,7 @@
         "Gap +4.5%"
       ],
       "risk_flags": [],
-      "intrinsic_value": 300.95,
+      "intrinsic_value": 300.98,
       "value_gap": null,
       "factor_premia": null,
       "mean_reversion": null,
@@ -306,7 +306,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-11T06:46:40.508963",
-      "last_seen": "2026-12-11T08:42:06.364142"
+      "last_seen": "2026-12-11T09:49:49.730269"
     },
     {
       "ticker": "TSLA",
