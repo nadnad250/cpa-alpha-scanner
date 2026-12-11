@@ -1,13 +1,13 @@
 {
   "risk_free_rate": 3.89,
-  "treasury_10y": 5.01,
-  "yield_curve": 0.14,
-  "vix": 21.83,
+  "treasury_10y": 4.92,
+  "yield_curve": 0.15,
+  "vix": 20.73,
   "dollar_index": 124.5892,
   "unemployment": 4.0,
   "cpi_yoy": null,
   "regime": "neutral",
   "regime_score": 0.0,
   "regime_reasons": [],
-  "fetched_at": "2026-12-10T14:22:23.759041"
+  "fetched_at": "2026-12-11T09:10:15.766512"
 }
