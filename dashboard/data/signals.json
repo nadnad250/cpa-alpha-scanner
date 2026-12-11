@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-11T00:31:24.932264",
+  "generated_at": "2026-12-11T06:46:40.509818",
   "date": "2026-12-11",
   "stats": {
-    "total": 8,
+    "total": 9,
     "buy_signals": 1,
-    "sell_signals": 7,
-    "avg_confidence": 0.89,
+    "sell_signals": 8,
+    "avg_confidence": 0.873,
     "avg_rr": 2.2,
     "win_rate": 0.6,
-    "active_positions": 8,
+    "active_positions": 9,
     "daily_pnl": 0.2277
   },
   "eod": {
     "tp_hit": 30,
     "sl_hit": 20,
-    "open": 8,
+    "open": 9,
     "cumulative_pnl": 0.2277
   },
   "signals": [
@@ -273,6 +273,40 @@
       "status": "open",
       "issued_at": "2026-12-11T00:31:24.931732",
       "last_seen": "2026-12-11T00:31:24.932264"
+    },
+    {
+      "ticker": "AVGO",
+      "action": "SELL",
+      "price": 322.25,
+      "take_profit": 300.98,
+      "stop_loss": 331.92,
+      "upside_pct": 6.6,
+      "confidence": 0.734,
+      "score": -0.3987,
+      "risk_reward": 2.2,
+      "kelly_position": 0.08,
+      "cpa_alpha": null,
+      "ml_proba_up": null,
+      "sector": "—",
+      "universe": "NASDAQ100",
+      "primary_reason": "Cassure ORB baissière (RVOL 1.9x, -VWAP) (contre-gap)",
+      "secondary_reasons": [
+        "RVOL 1.9x",
+        "VWAP en-dessous",
+        "Gap +4.5%"
+      ],
+      "risk_flags": [],
+      "intrinsic_value": 300.98,
+      "value_gap": null,
+      "factor_premia": null,
+      "mean_reversion": null,
+      "info_flow": null,
+      "news_score": null,
+      "top_news_title": null,
+      "top_news_url": null,
+      "status": "open",
+      "issued_at": "2026-12-11T06:46:40.508963",
+      "last_seen": "2026-12-11T06:46:40.509818"
     },
     {
       "ticker": "TSLA",
