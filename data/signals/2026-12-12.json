@@ -90,5 +90,28 @@
     "ml_proba_up": null,
     "risk_reward": 2.2,
     "primary_reason": "Cassure ORB baissière (RVOL 2.6x, -VWAP) +gap"
+  },
+  {
+    "ticker": "AFRM",
+    "action": "STRONG_BUY",
+    "entry_price": 66.19000244140625,
+    "stop_loss": 64.20430236816406,
+    "take_profit": 70.55854260253906,
+    "score": 0.4657985091547536,
+    "confidence": 0.7629643663907703,
+    "universe": "NASDAQ100",
+    "issued_at": "2026-12-12T06:43:28.679383",
+    "horizon_days": 1,
+    "horizon_hours": 24,
+    "status": "open",
+    "exit_price": null,
+    "exit_date": null,
+    "pnl_pct": null,
+    "max_favorable": null,
+    "max_adverse": null,
+    "sector": "",
+    "ml_proba_up": null,
+    "risk_reward": 2.2,
+    "primary_reason": "Cassure ORB haussière (RVOL 1.6x, +VWAP) +gap"
   }
 ]
