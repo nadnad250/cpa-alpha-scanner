@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:58:46.613074",
+  "generated_at": "2026-12-12T10:14:09.238179",
   "date": "2026-12-12",
   "stats": {
     "total": 10,
@@ -50,7 +50,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-12T00:43:39.136430",
-      "last_seen": "2026-12-12T08:58:46.613074"
+      "last_seen": "2026-12-12T10:14:09.238179"
     },
     {
       "ticker": "META",
@@ -118,7 +118,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-12T06:43:28.679383",
-      "last_seen": "2026-12-12T08:58:46.613074"
+      "last_seen": "2026-12-12T10:14:09.238179"
     },
     {
       "ticker": "SNOW",
