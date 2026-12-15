@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:57:18.218596",
+  "generated_at": "2026-12-15T13:30:53.062805",
   "date": "2026-12-15",
   "stats": {
     "total": 9,
@@ -81,12 +81,12 @@
     {
       "ticker": "PEP",
       "action": "STRONG_BUY",
-      "price": 138.81,
-      "take_profit": 146.86,
+      "price": 138.82,
+      "take_profit": 146.89,
       "stop_loss": 135.15,
       "upside_pct": 5.8,
       "confidence": 0.835,
-      "score": 0.6355,
+      "score": 0.6361,
       "risk_reward": 2.2,
       "kelly_position": 0.1,
       "cpa_alpha": null,
@@ -100,7 +100,7 @@
         "Gap +1.4%"
       ],
       "risk_flags": [],
-      "intrinsic_value": 146.86,
+      "intrinsic_value": 146.89,
       "value_gap": null,
       "factor_premia": null,
       "mean_reversion": null,
@@ -110,7 +110,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-15T03:57:49.421146",
-      "last_seen": "2026-12-15T12:57:18.218596"
+      "last_seen": "2026-12-15T13:30:53.062805"
     },
     {
       "ticker": "AFRM",
@@ -174,7 +174,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-15T10:58:18.406612",
-      "last_seen": "2026-12-15T12:57:18.218596"
+      "last_seen": "2026-12-15T13:30:53.062805"
     },
     {
       "ticker": "SNOW",
@@ -268,7 +268,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-15T10:58:18.406634",
-      "last_seen": "2026-12-15T12:57:18.218596"
+      "last_seen": "2026-12-15T13:30:53.062805"
     },
     {
       "ticker": "GILD",
@@ -302,7 +302,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-15T10:58:18.406637",
-      "last_seen": "2026-12-15T12:57:18.218596"
+      "last_seen": "2026-12-15T13:30:53.062805"
     },
     {
       "ticker": "SHOP",
