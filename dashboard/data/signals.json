@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-15T13:30:53.062805",
+  "generated_at": "2026-12-15T14:45:28.235025",
   "date": "2026-12-15",
   "stats": {
-    "total": 9,
+    "total": 10,
     "buy_signals": 4,
-    "sell_signals": 5,
-    "avg_confidence": 0.878,
+    "sell_signals": 6,
+    "avg_confidence": 0.866,
     "avg_rr": 2.2,
     "win_rate": 0.48,
-    "active_positions": 9,
+    "active_positions": 10,
     "daily_pnl": -0.2314
   },
   "eod": {
     "tp_hit": 24,
     "sl_hit": 26,
-    "open": 9,
+    "open": 10,
     "cumulative_pnl": -0.2314
   },
   "signals": [
@@ -303,6 +303,40 @@
       "status": "open",
       "issued_at": "2026-12-15T10:58:18.406637",
       "last_seen": "2026-12-15T13:30:53.062805"
+    },
+    {
+      "ticker": "BKNG",
+      "action": "STRONG_SELL",
+      "price": 150.74,
+      "take_profit": 140.79,
+      "stop_loss": 155.26,
+      "upside_pct": 6.6,
+      "confidence": 0.761,
+      "score": -0.4607,
+      "risk_reward": 2.2,
+      "kelly_position": 0.08,
+      "cpa_alpha": null,
+      "ml_proba_up": null,
+      "sector": "—",
+      "universe": "NASDAQ100",
+      "primary_reason": "Cassure ORB baissière (RVOL 2.4x, -VWAP) (contre-gap)",
+      "secondary_reasons": [
+        "RVOL 2.4x",
+        "VWAP en-dessous",
+        "Gap +2.5%"
+      ],
+      "risk_flags": [],
+      "intrinsic_value": 140.79,
+      "value_gap": null,
+      "factor_premia": null,
+      "mean_reversion": null,
+      "info_flow": null,
+      "news_score": null,
+      "top_news_title": null,
+      "top_news_url": null,
+      "status": "open",
+      "issued_at": "2026-12-15T14:45:28.234418",
+      "last_seen": "2026-12-15T14:45:28.235025"
     },
     {
       "ticker": "SHOP",
