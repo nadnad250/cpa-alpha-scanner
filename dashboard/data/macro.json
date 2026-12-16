@@ -1,7 +1,7 @@
 {
   "risk_free_rate": 4.14,
-  "treasury_10y": 4.86,
-  "yield_curve": 0.17,
+  "treasury_10y": 4.84,
+  "yield_curve": 0.19,
   "vix": 25.4,
   "dollar_index": 125.1602,
   "unemployment": 4.0,
@@ -11,5 +11,5 @@
   "regime_reasons": [
     "VIX élevé (25.4) — risk-off"
   ],
-  "fetched_at": "2026-12-16T17:06:58.246222"
+  "fetched_at": "2026-12-16T23:59:18.398165"
 }
