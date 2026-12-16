@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:45:20.735924",
+  "generated_at": "2026-12-16T08:11:40.142994",
   "date": "2026-12-16",
   "stats": {
     "total": 7,
@@ -50,7 +50,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-16T03:04:33.211684",
-      "last_seen": "2026-12-16T07:45:20.735924"
+      "last_seen": "2026-12-16T08:11:40.142994"
     },
     {
       "ticker": "PEP",
@@ -238,7 +238,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-15T10:58:18.406634",
-      "last_seen": "2026-12-16T07:45:20.735924"
+      "last_seen": "2026-12-16T08:11:40.142994"
     },
     {
       "ticker": "SHOP",
