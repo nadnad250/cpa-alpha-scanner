@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:20:44.098256",
+  "generated_at": "2026-12-18T18:23:37.402621+00:00",
   "date": "2026-12-18",
   "stats": {
     "total": 10,
@@ -23,7 +23,7 @@
       "action": "STRONG_BUY",
       "price": 29.0,
       "take_profit": 30.91,
-      "stop_loss": 28.13,
+      "stop_loss": 30.146,
       "upside_pct": 6.6,
       "confidence": 0.99,
       "score": 1.0,
@@ -46,7 +46,12 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-17T19:31:03.626988",
-      "last_seen": "2026-12-18T14:14:23.291585"
+      "last_seen": "2026-12-18T14:14:23.291585",
+      "current_price": 30.77,
+      "current_price_time": "2026-12-18T18:23:37.402621+00:00",
+      "pnl_pct_live": 6.1,
+      "trail_level": 3,
+      "progression_pct": 92.7
     },
     {
       "ticker": "MRNA",
@@ -80,7 +85,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-18T18:20:44.097662",
-      "last_seen": "2026-12-18T18:20:44.098256"
+      "last_seen": "2026-12-18T18:20:44.098256",
+      "current_price": 245.89,
+      "current_price_time": "2026-12-18T18:23:37.402621+00:00",
+      "pnl_pct_live": -0.59,
+      "progression_pct": -19.8
     },
     {
       "ticker": "NVDA",
@@ -110,7 +119,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-17T19:31:03.626998",
-      "last_seen": "2026-12-18T18:20:44.098256"
+      "last_seen": "2026-12-18T18:20:44.098256",
+      "current_price": 139.17,
+      "current_price_time": "2026-12-18T18:23:37.402621+00:00",
+      "pnl_pct_live": 1.07,
+      "progression_pct": 16.2
     },
     {
       "ticker": "CRSP",
@@ -140,7 +153,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-17T18:36:50.522420",
-      "last_seen": "2026-12-18T18:20:44.098256"
+      "last_seen": "2026-12-18T18:20:44.098256",
+      "current_price": 41.06,
+      "current_price_time": "2026-12-18T18:23:37.402621+00:00",
+      "pnl_pct_live": -2.33,
+      "progression_pct": -77.8
     },
     {
       "ticker": "AVGO",
@@ -170,7 +187,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-17T20:42:50.781026",
-      "last_seen": "2026-12-18T18:20:44.098256"
+      "last_seen": "2026-12-18T18:20:44.098256",
+      "current_price": 389.95,
+      "current_price_time": "2026-12-18T18:23:37.402621+00:00",
+      "pnl_pct_live": 1.22,
+      "progression_pct": 18.5
     },
     {
       "ticker": "CSCO",
@@ -204,14 +225,18 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-18T18:20:44.097671",
-      "last_seen": "2026-12-18T18:20:44.098256"
+      "last_seen": "2026-12-18T18:20:44.098256",
+      "current_price": 130.41,
+      "current_price_time": "2026-12-18T18:23:37.402621+00:00",
+      "pnl_pct_live": -0.09,
+      "progression_pct": -3.1
     },
     {
       "ticker": "MSFT",
       "action": "STRONG_BUY",
       "price": 439.04,
       "take_profit": 456.29,
-      "stop_loss": 431.2,
+      "stop_loss": 439.04,
       "upside_pct": 3.9,
       "confidence": 0.906,
       "score": 0.8024,
@@ -234,7 +259,12 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-17T19:31:03.627002",
-      "last_seen": "2026-12-18T18:20:44.098256"
+      "last_seen": "2026-12-18T18:20:44.098256",
+      "current_price": 448.18,
+      "current_price_time": "2026-12-18T18:23:37.402621+00:00",
+      "pnl_pct_live": 2.08,
+      "trail_level": 1,
+      "progression_pct": 53.0
     },
     {
       "ticker": "ARM",
@@ -268,7 +298,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-18T14:14:23.291027",
-      "last_seen": "2026-12-18T14:14:23.291585"
+      "last_seen": "2026-12-18T14:14:23.291585",
+      "current_price": 193.68,
+      "current_price_time": "2026-12-18T18:23:37.402621+00:00",
+      "pnl_pct_live": 0.55,
+      "progression_pct": 8.3
     },
     {
       "ticker": "AAPL",
@@ -302,14 +336,18 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-18T18:20:44.097674",
-      "last_seen": "2026-12-18T18:20:44.098256"
+      "last_seen": "2026-12-18T18:20:44.098256",
+      "current_price": 337.62,
+      "current_price_time": "2026-12-18T18:23:37.402621+00:00",
+      "pnl_pct_live": -0.04,
+      "progression_pct": -1.4
     },
     {
       "ticker": "ANSS",
       "action": "STRONG_SELL",
       "price": 9.11,
       "take_profit": 8.51,
-      "stop_loss": 9.38,
+      "stop_loss": 8.959999999999999,
       "upside_pct": 6.6,
       "confidence": 0.921,
       "score": -0.8372,
@@ -332,7 +370,12 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-17T22:58:00.465702",
-      "last_seen": "2026-12-18T18:20:44.098256"
+      "last_seen": "2026-12-18T18:20:44.098256",
+      "current_price": 8.61,
+      "current_price_time": "2026-12-18T18:23:37.402621+00:00",
+      "pnl_pct_live": 5.49,
+      "trail_level": 2,
+      "progression_pct": 83.3
     },
     {
       "ticker": "SHOP",
