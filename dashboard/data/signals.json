@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:22:50.090204",
+  "generated_at": "2026-12-21T23:12:03.537705",
   "date": "2026-12-21",
   "stats": {
     "total": 10,
@@ -170,7 +170,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-21T17:04:18.981687",
-      "last_seen": "2026-12-21T22:22:50.090204"
+      "last_seen": "2026-12-21T23:12:03.537705"
     },
     {
       "ticker": "ARM",
@@ -264,7 +264,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-21T21:49:17.631513",
-      "last_seen": "2026-12-21T22:22:50.090204"
+      "last_seen": "2026-12-21T23:12:03.537705"
     },
     {
       "ticker": "PAYX",
@@ -298,7 +298,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-21T17:04:18.981696",
-      "last_seen": "2026-12-21T22:22:50.090204"
+      "last_seen": "2026-12-21T23:12:03.537705"
     },
     {
       "ticker": "GOOGL",
