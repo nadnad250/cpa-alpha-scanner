@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-21T23:12:03.537705",
+  "generated_at": "2026-12-21T23:15:36.775810+00:00",
   "date": "2026-12-21",
   "stats": {
-    "total": 10,
-    "buy_signals": 8,
-    "sell_signals": 2,
+    "total": 0,
+    "buy_signals": 0,
+    "sell_signals": 0,
     "avg_confidence": 0.871,
     "avg_rr": 2.2,
-    "win_rate": 0.58,
-    "active_positions": 10,
-    "daily_pnl": 0.1225
+    "win_rate": 0.583,
+    "active_positions": 0,
+    "daily_pnl": 0.17
   },
   "eod": {
-    "tp_hit": 29,
-    "sl_hit": 21,
-    "open": 10,
-    "cumulative_pnl": 0.1225
+    "tp_hit": 35,
+    "sl_hit": 25,
+    "open": 0,
+    "cumulative_pnl": 0.17
   },
   "signals": [
     {
@@ -44,9 +44,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-18T18:20:44.097662",
-      "last_seen": "2026-12-21T17:04:18.982184"
+      "last_seen": "2026-12-21T17:04:18.982184",
+      "current_price": 245.49,
+      "current_price_time": "2026-12-21T23:15:36.775810+00:00",
+      "exit_price": 245.49,
+      "exit_date": "2026-12-21T23:15:36.775810+00:00",
+      "pnl_pct": -0.76,
+      "pnl_pct_live": -0.76
     },
     {
       "ticker": "NVDA",
@@ -74,9 +80,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-18T22:59:02.407169",
-      "last_seen": "2026-12-21T17:04:18.982184"
+      "last_seen": "2026-12-21T17:04:18.982184",
+      "current_price": 141.48,
+      "current_price_time": "2026-12-21T23:15:36.775810+00:00",
+      "exit_price": 141.48,
+      "exit_date": "2026-12-21T23:15:36.775810+00:00",
+      "pnl_pct": 0.18,
+      "pnl_pct_live": 0.18
     },
     {
       "ticker": "CSCO",
@@ -104,9 +116,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-18T18:20:44.097671",
-      "last_seen": "2026-12-21T17:04:18.982184"
+      "last_seen": "2026-12-21T17:04:18.982184",
+      "current_price": 131.49,
+      "current_price_time": "2026-12-21T23:15:36.775810+00:00",
+      "exit_price": 131.49,
+      "exit_date": "2026-12-21T23:15:36.775810+00:00",
+      "pnl_pct": 0.74,
+      "pnl_pct_live": 0.74
     },
     {
       "ticker": "FANG",
@@ -134,9 +152,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-18T22:59:02.407181",
-      "last_seen": "2026-12-21T17:04:18.982184"
+      "last_seen": "2026-12-21T17:04:18.982184",
+      "current_price": 171.13,
+      "current_price_time": "2026-12-21T23:15:36.775810+00:00",
+      "exit_price": 171.13,
+      "exit_date": "2026-12-21T23:15:36.775810+00:00",
+      "pnl_pct": 0.75,
+      "pnl_pct_live": 0.75
     },
     {
       "ticker": "RBLX",
@@ -168,9 +192,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-21T17:04:18.981687",
-      "last_seen": "2026-12-21T23:12:03.537705"
+      "last_seen": "2026-12-21T23:12:03.537705",
+      "current_price": 78.04,
+      "current_price_time": "2026-12-21T23:15:36.775810+00:00",
+      "exit_price": 78.04,
+      "exit_date": "2026-12-21T23:15:36.775810+00:00",
+      "pnl_pct": 0.0,
+      "pnl_pct_live": 0.0
     },
     {
       "ticker": "ARM",
@@ -198,9 +228,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-18T14:14:23.291027",
-      "last_seen": "2026-12-21T17:04:18.982184"
+      "last_seen": "2026-12-21T17:04:18.982184",
+      "current_price": 197.21,
+      "current_price_time": "2026-12-21T23:15:36.775810+00:00",
+      "exit_price": 197.21,
+      "exit_date": "2026-12-21T23:15:36.775810+00:00",
+      "pnl_pct": 2.38,
+      "pnl_pct_live": 2.38
     },
     {
       "ticker": "AAPL",
@@ -228,9 +264,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-18T18:20:44.097674",
-      "last_seen": "2026-12-21T17:04:18.982184"
+      "last_seen": "2026-12-21T17:04:18.982184",
+      "current_price": 341.91,
+      "current_price_time": "2026-12-21T23:15:36.775810+00:00",
+      "exit_price": 341.91,
+      "exit_date": "2026-12-21T23:15:36.775810+00:00",
+      "pnl_pct": 1.23,
+      "pnl_pct_live": 1.23
     },
     {
       "ticker": "AMZN",
@@ -262,9 +304,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-21T21:49:17.631513",
-      "last_seen": "2026-12-21T23:12:03.537705"
+      "last_seen": "2026-12-21T23:12:03.537705",
+      "current_price": 269.49,
+      "current_price_time": "2026-12-21T23:15:36.775810+00:00",
+      "exit_price": 269.49,
+      "exit_date": "2026-12-21T23:15:36.775810+00:00",
+      "pnl_pct": 0.0,
+      "pnl_pct_live": 0.0
     },
     {
       "ticker": "PAYX",
@@ -296,9 +344,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-21T17:04:18.981696",
-      "last_seen": "2026-12-21T23:12:03.537705"
+      "last_seen": "2026-12-21T23:12:03.537705",
+      "current_price": 107.44,
+      "current_price_time": "2026-12-21T23:15:36.775810+00:00",
+      "exit_price": 107.44,
+      "exit_date": "2026-12-21T23:15:36.775810+00:00",
+      "pnl_pct": 0.0,
+      "pnl_pct_live": 0.0
     },
     {
       "ticker": "GOOGL",
@@ -330,9 +384,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-21T17:04:18.981700",
-      "last_seen": "2026-12-21T17:04:18.982184"
+      "last_seen": "2026-12-21T17:04:18.982184",
+      "current_price": 290.11,
+      "current_price_time": "2026-12-21T23:15:36.775810+00:00",
+      "exit_price": 290.11,
+      "exit_date": "2026-12-21T23:15:36.775810+00:00",
+      "pnl_pct": 0.23,
+      "pnl_pct_live": 0.23
     },
     {
       "ticker": "WOLF",
