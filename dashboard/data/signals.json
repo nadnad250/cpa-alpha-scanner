@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T23:52:01.646828",
-  "date": "2026-12-21",
+  "generated_at": "2026-12-22T01:44:21.616957",
+  "date": "2026-12-22",
   "stats": {
     "total": 10,
     "buy_signals": 8,
@@ -230,7 +230,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-21T17:04:18.981687",
-      "last_seen": "2026-12-21T23:52:01.646828"
+      "last_seen": "2026-12-22T01:44:21.616957"
     },
     {
       "ticker": "AMZN",
@@ -294,7 +294,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-21T17:04:18.981696",
-      "last_seen": "2026-12-21T23:52:01.646828"
+      "last_seen": "2026-12-22T01:44:21.616957"
     },
     {
       "ticker": "MSFT",
@@ -328,7 +328,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-21T23:52:01.646006",
-      "last_seen": "2026-12-21T23:52:01.646828"
+      "last_seen": "2026-12-22T01:44:21.616957"
     },
     {
       "ticker": "WOLF",
