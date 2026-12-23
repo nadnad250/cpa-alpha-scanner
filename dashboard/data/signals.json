@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-22T23:55:33.220701",
+  "generated_at": "2026-12-23T00:45:54.292825+00:00",
   "date": "2026-12-22",
   "stats": {
-    "total": 10,
-    "buy_signals": 3,
-    "sell_signals": 7,
+    "total": 4,
+    "buy_signals": 1,
+    "sell_signals": 3,
     "avg_confidence": 0.828,
     "avg_rr": 2.2,
-    "win_rate": 0.56,
-    "active_positions": 10,
-    "daily_pnl": 0.1259
+    "win_rate": 0.536,
+    "active_positions": 4,
+    "daily_pnl": 0.0824
   },
   "eod": {
-    "tp_hit": 28,
-    "sl_hit": 22,
-    "open": 10,
-    "cumulative_pnl": 0.1259
+    "tp_hit": 30,
+    "sl_hit": 26,
+    "open": 4,
+    "cumulative_pnl": 0.0824
   },
   "signals": [
     {
@@ -50,7 +50,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-22T20:00:18.824204",
-      "last_seen": "2026-12-22T23:55:33.220701"
+      "last_seen": "2026-12-22T23:55:33.220701",
+      "current_price": 8.87,
+      "current_price_time": "2026-12-23T00:45:54.292825+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "RBLX",
@@ -78,9 +82,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-21T17:04:18.981687",
-      "last_seen": "2026-12-22T20:41:11.509137"
+      "last_seen": "2026-12-22T20:41:11.509137",
+      "current_price": 75.41,
+      "current_price_time": "2026-12-23T00:45:54.292825+00:00",
+      "exit_price": 75.41,
+      "exit_date": "2026-12-23T00:45:54.292825+00:00",
+      "pnl_pct": -3.94,
+      "pnl_pct_live": -3.94
     },
     {
       "ticker": "AMZN",
@@ -108,9 +118,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-21T21:49:17.631513",
-      "last_seen": "2026-12-22T21:38:25.460322"
+      "last_seen": "2026-12-22T21:38:25.460322",
+      "current_price": 272.85,
+      "current_price_time": "2026-12-23T00:45:54.292825+00:00",
+      "exit_price": 272.85,
+      "exit_date": "2026-12-23T00:45:54.292825+00:00",
+      "pnl_pct": 1.25,
+      "pnl_pct_live": 1.25
     },
     {
       "ticker": "CDNS",
@@ -144,7 +160,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-22T20:00:18.824214",
-      "last_seen": "2026-12-22T23:55:33.220701"
+      "last_seen": "2026-12-22T23:55:33.220701",
+      "current_price": 277.59,
+      "current_price_time": "2026-12-23T00:45:54.292825+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "SNPS",
@@ -178,7 +198,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-22T20:41:11.508471",
-      "last_seen": "2026-12-22T23:55:33.220701"
+      "last_seen": "2026-12-22T23:55:33.220701",
+      "current_price": 422.08,
+      "current_price_time": "2026-12-23T00:45:54.292825+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "WOLF",
@@ -212,7 +236,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-22T20:41:11.508480",
-      "last_seen": "2026-12-22T23:55:33.220701"
+      "last_seen": "2026-12-22T23:55:33.220701",
+      "current_price": 27.01,
+      "current_price_time": "2026-12-23T00:45:54.292825+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "MSFT",
@@ -240,9 +268,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-21T23:52:01.646006",
-      "last_seen": "2026-12-22T21:38:25.460322"
+      "last_seen": "2026-12-22T21:38:25.460322",
+      "current_price": 458.9,
+      "current_price_time": "2026-12-23T00:45:54.292825+00:00",
+      "exit_price": 458.9,
+      "exit_date": "2026-12-23T00:45:54.292825+00:00",
+      "pnl_pct": -0.02,
+      "pnl_pct_live": -0.02
     },
     {
       "ticker": "QCOM",
@@ -270,9 +304,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "sl_hit",
       "issued_at": "2026-12-22T15:14:15.234640",
-      "last_seen": "2026-12-22T20:41:11.509137"
+      "last_seen": "2026-12-22T20:41:11.509137",
+      "current_price": 161.79,
+      "current_price_time": "2026-12-23T00:45:54.292825+00:00",
+      "exit_price": 161.22,
+      "exit_date": "2026-12-23T00:45:54.292825+00:00",
+      "pnl_pct": -1.94,
+      "pnl_pct_live": -1.94
     },
     {
       "ticker": "PAYX",
@@ -304,9 +344,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-21T17:04:18.981696",
-      "last_seen": "2026-12-22T22:33:21.269320"
+      "last_seen": "2026-12-22T22:33:21.269320",
+      "current_price": 109.54,
+      "current_price_time": "2026-12-23T00:45:54.292825+00:00",
+      "exit_price": 109.54,
+      "exit_date": "2026-12-23T00:45:54.292825+00:00",
+      "pnl_pct": 0.0,
+      "pnl_pct_live": 0.0
     },
     {
       "ticker": "GOOGL",
@@ -334,9 +380,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-21T17:04:18.981700",
-      "last_seen": "2026-12-22T20:41:11.509137"
+      "last_seen": "2026-12-22T20:41:11.509137",
+      "current_price": 289.89,
+      "current_price_time": "2026-12-23T00:45:54.292825+00:00",
+      "exit_price": 289.89,
+      "exit_date": "2026-12-23T00:45:54.292825+00:00",
+      "pnl_pct": 0.3,
+      "pnl_pct_live": 0.3
     },
     {
       "ticker": "ANSS",
