@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T22:20:22.264533",
+  "generated_at": "2026-12-23T23:48:42.212170",
   "date": "2026-12-23",
   "stats": {
     "total": 10,
     "buy_signals": 6,
     "sell_signals": 4,
-    "avg_confidence": 0.814,
+    "avg_confidence": 0.811,
     "avg_rr": 2.2,
     "win_rate": 0.52,
     "active_positions": 10,
@@ -182,7 +182,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-23T21:27:40.140611",
-      "last_seen": "2026-12-23T21:27:40.141525"
+      "last_seen": "2026-12-23T23:48:42.212170"
     },
     {
       "ticker": "AVGO",
@@ -216,31 +216,31 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-23T21:27:40.140615",
-      "last_seen": "2026-12-23T21:27:40.141525"
+      "last_seen": "2026-12-23T23:48:42.212170"
     },
     {
       "ticker": "ANSS",
       "action": "STRONG_SELL",
-      "price": 7.92,
-      "take_profit": 7.4,
-      "stop_loss": 8.16,
+      "price": 7.9,
+      "take_profit": 7.38,
+      "stop_loss": 8.14,
       "upside_pct": 6.6,
-      "confidence": 0.99,
-      "score": -1.0,
+      "confidence": 0.966,
+      "score": -0.9429,
       "risk_reward": 2.2,
       "kelly_position": 0.12,
       "cpa_alpha": null,
       "ml_proba_up": null,
       "sector": "—",
       "universe": "NASDAQ100",
-      "primary_reason": "Cassure ORB baissière (RVOL 3.3x, -VWAP) +gap",
+      "primary_reason": "Cassure ORB baissière (RVOL 4.1x, -VWAP) +gap",
       "secondary_reasons": [
-        "RVOL 3.3x",
+        "RVOL 4.1x",
         "VWAP en-dessous",
         "Gap -2.0%"
       ],
       "risk_flags": [],
-      "intrinsic_value": 7.4,
+      "intrinsic_value": 7.38,
       "value_gap": null,
       "factor_premia": null,
       "mean_reversion": null,
@@ -250,7 +250,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-23T15:04:52.446686",
-      "last_seen": "2026-12-23T20:27:42.030151"
+      "last_seen": "2026-12-23T23:48:42.212170"
     },
     {
       "ticker": "SNPS",
