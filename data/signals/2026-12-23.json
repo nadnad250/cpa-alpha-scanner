@@ -1,0 +1,25 @@
+[
+  {
+    "ticker": "ANSS",
+    "action": "STRONG_SELL",
+    "entry_price": 8.117400169372559,
+    "stop_loss": 8.360922174453735,
+    "take_profit": 7.58165175819397,
+    "score": -0.5952364805506675,
+    "confidence": 0.8179755042340338,
+    "universe": "NASDAQ100",
+    "issued_at": "2026-12-23T15:04:52.446686",
+    "horizon_days": 1,
+    "horizon_hours": 24,
+    "status": "open",
+    "exit_price": null,
+    "exit_date": null,
+    "pnl_pct": null,
+    "max_favorable": null,
+    "max_adverse": null,
+    "sector": "",
+    "ml_proba_up": null,
+    "risk_reward": 2.2,
+    "primary_reason": "Cassure ORB baissière (RVOL 1.6x, -VWAP) +gap"
+  }
+]
