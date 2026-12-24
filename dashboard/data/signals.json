@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-23T23:48:42.212170",
+  "generated_at": "2026-12-24T00:20:51.590595+00:00",
   "date": "2026-12-23",
   "stats": {
-    "total": 10,
-    "buy_signals": 6,
-    "sell_signals": 4,
+    "total": 6,
+    "buy_signals": 5,
+    "sell_signals": 1,
     "avg_confidence": 0.811,
     "avg_rr": 2.2,
-    "win_rate": 0.52,
-    "active_positions": 10,
-    "daily_pnl": -0.0078
+    "win_rate": 0.5,
+    "active_positions": 6,
+    "daily_pnl": -0.1209
   },
   "eod": {
-    "tp_hit": 26,
-    "sl_hit": 24,
-    "open": 10,
-    "cumulative_pnl": -0.0078
+    "tp_hit": 27,
+    "sl_hit": 27,
+    "open": 6,
+    "cumulative_pnl": -0.1209
   },
   "signals": [
     {
@@ -44,9 +44,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-22T20:00:18.824204",
-      "last_seen": "2026-12-23T20:27:42.030151"
+      "last_seen": "2026-12-23T20:27:42.030151",
+      "current_price": 7.9,
+      "current_price_time": "2026-12-24T00:20:51.590595+00:00",
+      "exit_price": 7.9,
+      "exit_date": "2026-12-24T00:20:51.590595+00:00",
+      "pnl_pct": -11.34,
+      "pnl_pct_live": -11.34
     },
     {
       "ticker": "AMD",
@@ -80,7 +86,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-23T21:27:40.140599",
-      "last_seen": "2026-12-23T21:27:40.141525"
+      "last_seen": "2026-12-23T21:27:40.141525",
+      "current_price": 487.37,
+      "current_price_time": "2026-12-24T00:20:51.590595+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "ISRG",
@@ -114,7 +124,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-23T22:20:22.263790",
-      "last_seen": "2026-12-23T22:20:22.264533"
+      "last_seen": "2026-12-23T22:20:22.264533",
+      "current_price": 436.09,
+      "current_price_time": "2026-12-24T00:20:51.590595+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "NVDA",
@@ -148,7 +162,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-23T22:20:22.263799",
-      "last_seen": "2026-12-23T22:20:22.264533"
+      "last_seen": "2026-12-23T22:20:22.264533",
+      "current_price": 140.72,
+      "current_price_time": "2026-12-24T00:20:51.590595+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "LRCX",
@@ -182,7 +200,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-23T21:27:40.140611",
-      "last_seen": "2026-12-23T23:48:42.212170"
+      "last_seen": "2026-12-23T23:48:42.212170",
+      "current_price": 181.29,
+      "current_price_time": "2026-12-24T00:20:51.590595+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "AVGO",
@@ -216,7 +238,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-23T21:27:40.140615",
-      "last_seen": "2026-12-23T23:48:42.212170"
+      "last_seen": "2026-12-23T23:48:42.212170",
+      "current_price": 399.36,
+      "current_price_time": "2026-12-24T00:20:51.590595+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "ANSS",
@@ -250,7 +276,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-23T15:04:52.446686",
-      "last_seen": "2026-12-23T23:48:42.212170"
+      "last_seen": "2026-12-23T23:48:42.212170",
+      "current_price": 7.9,
+      "current_price_time": "2026-12-24T00:20:51.590595+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "SNPS",
@@ -278,9 +308,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-22T20:41:11.508471",
-      "last_seen": "2026-12-23T21:27:40.141525"
+      "last_seen": "2026-12-23T21:27:40.141525",
+      "current_price": 422.37,
+      "current_price_time": "2026-12-24T00:20:51.590595+00:00",
+      "exit_price": 422.37,
+      "exit_date": "2026-12-24T00:20:51.590595+00:00",
+      "pnl_pct": -0.09,
+      "pnl_pct_live": -0.09
     },
     {
       "ticker": "CDNS",
@@ -308,9 +344,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-22T20:00:18.824214",
-      "last_seen": "2026-12-23T20:27:42.030151"
+      "last_seen": "2026-12-23T20:27:42.030151",
+      "current_price": 278.7,
+      "current_price_time": "2026-12-24T00:20:51.590595+00:00",
+      "exit_price": 278.7,
+      "exit_date": "2026-12-24T00:20:51.590595+00:00",
+      "pnl_pct": 0.75,
+      "pnl_pct_live": 0.75
     },
     {
       "ticker": "WOLF",
@@ -338,9 +380,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-22T20:41:11.508480",
-      "last_seen": "2026-12-23T21:27:40.141525"
+      "last_seen": "2026-12-23T21:27:40.141525",
+      "current_price": 27.23,
+      "current_price_time": "2026-12-24T00:20:51.590595+00:00",
+      "exit_price": 27.23,
+      "exit_date": "2026-12-24T00:20:51.590595+00:00",
+      "pnl_pct": -0.63,
+      "pnl_pct_live": -0.63
     },
     {
       "ticker": "ANSS",
