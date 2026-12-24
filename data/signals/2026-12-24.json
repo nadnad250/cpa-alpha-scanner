@@ -1,0 +1,25 @@
+[
+  {
+    "ticker": "COIN",
+    "action": "BUY",
+    "entry_price": 101.66999816894531,
+    "stop_loss": 99.05999755859375,
+    "take_profit": 107.41199951171875,
+    "score": 0.3751126438627631,
+    "confidence": 0.7244228736416743,
+    "universe": "NASDAQ100",
+    "issued_at": "2026-12-24T22:16:02.692439",
+    "horizon_days": 1,
+    "horizon_hours": 24,
+    "status": "open",
+    "exit_price": null,
+    "exit_date": null,
+    "pnl_pct": null,
+    "max_favorable": null,
+    "max_adverse": null,
+    "sector": "",
+    "ml_proba_up": null,
+    "risk_reward": 2.2,
+    "primary_reason": "Cassure ORB haussière (RVOL 1.5x, +VWAP) +gap"
+  }
+]
