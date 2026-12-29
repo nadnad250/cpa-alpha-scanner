@@ -1,9 +1,9 @@
 {
   "risk_free_rate": 4.14,
-  "treasury_10y": 5.02,
+  "treasury_10y": 5.04,
   "yield_curve": 0.19,
   "vix": 14.82,
-  "dollar_index": 125.8799,
+  "dollar_index": 125.3748,
   "unemployment": 4.0,
   "cpi_yoy": null,
   "regime": "neutral",
@@ -11,5 +11,5 @@
   "regime_reasons": [
     "VIX bas (14.82) — risk-on"
   ],
-  "fetched_at": "2026-12-28T16:42:48.401455"
+  "fetched_at": "2026-12-29T01:48:33.570727"
 }
