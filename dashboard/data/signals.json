@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-30T21:03:17.388996",
+  "generated_at": "2026-12-30T22:20:15.168906",
   "date": "2026-12-30",
   "stats": {
-    "total": 4,
-    "buy_signals": 2,
+    "total": 5,
+    "buy_signals": 3,
     "sell_signals": 2,
-    "avg_confidence": 0.809,
+    "avg_confidence": 0.793,
     "avg_rr": 2.2,
     "win_rate": 0.5,
-    "active_positions": 4,
+    "active_positions": 5,
     "daily_pnl": 0.0272
   },
   "eod": {
     "tp_hit": 25,
     "sl_hit": 25,
-    "open": 4,
+    "open": 5,
     "cumulative_pnl": 0.0272
   },
   "signals": [
@@ -79,6 +79,36 @@
       "last_seen": "2026-12-30T21:03:17.388996"
     },
     {
+      "ticker": "PANW",
+      "action": "BUY",
+      "price": 507.74,
+      "take_profit": 525.95,
+      "stop_loss": 499.46,
+      "upside_pct": 3.6,
+      "confidence": 0.727,
+      "score": 0.3814,
+      "risk_reward": 2.2,
+      "kelly_position": 0.084,
+      "cpa_alpha": null,
+      "ml_proba_up": null,
+      "sector": "—",
+      "universe": "NASDAQ100",
+      "primary_reason": "Cassure ORB haussière (RVOL 1.5x, +VWAP) +gap",
+      "secondary_reasons": [],
+      "risk_flags": [],
+      "intrinsic_value": null,
+      "value_gap": 0,
+      "factor_premia": 0,
+      "mean_reversion": 0,
+      "info_flow": 0,
+      "news_score": null,
+      "top_news_title": null,
+      "top_news_url": null,
+      "status": "open",
+      "issued_at": "2026-12-29T21:44:33.239802",
+      "last_seen": "2026-12-30T22:20:15.168906"
+    },
+    {
       "ticker": "NVDA",
       "action": "STRONG_SELL",
       "price": 136.57,
@@ -110,7 +140,7 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-30T21:03:17.388243",
-      "last_seen": "2026-12-30T21:03:17.388996"
+      "last_seen": "2026-12-30T22:20:15.168906"
     },
     {
       "ticker": "NVDA",
