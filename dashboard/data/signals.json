@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-30T15:27:14.997928",
+  "generated_at": "2026-12-30T20:25:14.328613",
   "date": "2026-12-30",
   "stats": {
-    "total": 3,
+    "total": 4,
     "buy_signals": 3,
-    "sell_signals": 0,
-    "avg_confidence": 0.842,
+    "sell_signals": 1,
+    "avg_confidence": 0.806,
     "avg_rr": 2.2,
     "win_rate": 0.5,
-    "active_positions": 3,
+    "active_positions": 4,
     "daily_pnl": -0.0058
   },
   "eod": {
     "tp_hit": 25,
     "sl_hit": 25,
-    "open": 3,
+    "open": 4,
     "cumulative_pnl": -0.0058
   },
   "signals": [
@@ -115,6 +115,40 @@
       "status": "open",
       "issued_at": "2026-12-29T21:44:33.239802",
       "last_seen": "2026-12-30T15:27:14.997928"
+    },
+    {
+      "ticker": "NVDA",
+      "action": "SELL",
+      "price": 136.34,
+      "take_profit": 127.34,
+      "stop_loss": 140.43,
+      "upside_pct": 6.6,
+      "confidence": 0.701,
+      "score": -0.3203,
+      "risk_reward": 2.2,
+      "kelly_position": 0.05,
+      "cpa_alpha": null,
+      "ml_proba_up": null,
+      "sector": "—",
+      "universe": "NASDAQ100",
+      "primary_reason": "Cassure ORB baissière (RVOL 1.7x, -VWAP)",
+      "secondary_reasons": [
+        "RVOL 1.7x",
+        "VWAP en-dessous",
+        "Gap +0.2%"
+      ],
+      "risk_flags": [],
+      "intrinsic_value": 127.34,
+      "value_gap": null,
+      "factor_premia": null,
+      "mean_reversion": null,
+      "info_flow": null,
+      "news_score": null,
+      "top_news_title": null,
+      "top_news_url": null,
+      "status": "open",
+      "issued_at": "2026-12-30T20:25:14.327865",
+      "last_seen": "2026-12-30T20:25:14.328613"
     },
     {
       "ticker": "ANSS",
