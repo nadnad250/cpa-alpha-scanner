@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-30T00:55:18.020876",
+  "generated_at": "2026-12-30T14:51:10.451919+00:00",
   "date": "2026-12-30",
   "stats": {
-    "total": 1,
-    "buy_signals": 1,
+    "total": 0,
+    "buy_signals": 0,
     "sell_signals": 0,
     "avg_confidence": 0.727,
     "avg_rr": 2.2,
-    "win_rate": 0.5,
-    "active_positions": 1,
-    "daily_pnl": 0.0017
+    "win_rate": 0.51,
+    "active_positions": 0,
+    "daily_pnl": 0.0376
   },
   "eod": {
-    "tp_hit": 25,
+    "tp_hit": 26,
     "sl_hit": 25,
-    "open": 1,
-    "cumulative_pnl": 0.0017
+    "open": 0,
+    "cumulative_pnl": 0.0376
   },
   "signals": [
     {
@@ -48,9 +48,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "tp_hit",
       "issued_at": "2026-12-29T21:44:33.239802",
-      "last_seen": "2026-12-30T00:55:18.020876"
+      "last_seen": "2026-12-30T00:55:18.020876",
+      "current_price": 533.62,
+      "current_price_time": "2026-12-30T14:51:10.451919+00:00",
+      "exit_price": 525.95,
+      "exit_date": "2026-12-30T14:51:10.451919+00:00",
+      "pnl_pct": 3.59,
+      "pnl_pct_live": 3.59
     },
     {
       "ticker": "ANSS",
