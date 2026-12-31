@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-31T00:34:52.185319",
+  "generated_at": "2026-12-31T01:42:10.749728+00:00",
   "date": "2026-12-31",
   "stats": {
-    "total": 6,
-    "buy_signals": 4,
+    "total": 5,
+    "buy_signals": 3,
     "sell_signals": 2,
     "avg_confidence": 0.806,
     "avg_rr": 2.2,
-    "win_rate": 0.5,
-    "active_positions": 6,
-    "daily_pnl": 0.0272
+    "win_rate": 0.51,
+    "active_positions": 5,
+    "daily_pnl": 0.0571
   },
   "eod": {
-    "tp_hit": 25,
+    "tp_hit": 26,
     "sl_hit": 25,
-    "open": 6,
-    "cumulative_pnl": 0.0272
+    "open": 5,
+    "cumulative_pnl": 0.0571
   },
   "signals": [
     {
@@ -46,7 +46,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-30T15:27:14.997542",
-      "last_seen": "2026-12-30T21:03:17.388996"
+      "last_seen": "2026-12-30T21:03:17.388996",
+      "current_price": 254.0,
+      "current_price_time": "2026-12-31T01:42:10.749728+00:00",
+      "pnl_pct_live": -2.39,
+      "progression_pct": -79.6
     },
     {
       "ticker": "PLTR",
@@ -80,7 +84,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-31T00:34:52.184969",
-      "last_seen": "2026-12-31T00:34:52.185319"
+      "last_seen": "2026-12-31T00:34:52.185319",
+      "current_price": 212.81,
+      "current_price_time": "2026-12-31T01:42:10.749728+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "DDOG",
@@ -110,7 +118,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-30T15:27:14.997554",
-      "last_seen": "2026-12-30T21:03:17.388996"
+      "last_seen": "2026-12-30T21:03:17.388996",
+      "current_price": 202.43,
+      "current_price_time": "2026-12-31T01:42:10.749728+00:00",
+      "pnl_pct_live": -2.99,
+      "progression_pct": -99.7
     },
     {
       "ticker": "PANW",
@@ -138,9 +150,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-29T21:44:33.239802",
-      "last_seen": "2026-12-30T22:20:15.168906"
+      "last_seen": "2026-12-30T22:20:15.168906",
+      "current_price": 522.9,
+      "current_price_time": "2026-12-31T01:42:10.749728+00:00",
+      "exit_price": 522.9,
+      "exit_date": "2026-12-31T01:42:10.749728+00:00",
+      "pnl_pct": 2.99,
+      "pnl_pct_live": 2.99
     },
     {
       "ticker": "NVDA",
@@ -174,7 +192,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-30T21:03:17.388243",
-      "last_seen": "2026-12-30T23:00:47.628355"
+      "last_seen": "2026-12-30T23:00:47.628355",
+      "current_price": 136.57,
+      "current_price_time": "2026-12-31T01:42:10.749728+00:00",
+      "pnl_pct_live": 0.0,
+      "progression_pct": 0.0
     },
     {
       "ticker": "NVDA",
@@ -204,7 +226,11 @@
       "top_news_url": null,
       "status": "open",
       "issued_at": "2026-12-30T20:25:14.327865",
-      "last_seen": "2026-12-30T21:03:17.388996"
+      "last_seen": "2026-12-30T21:03:17.388996",
+      "current_price": 136.57,
+      "current_price_time": "2026-12-31T01:42:10.749728+00:00",
+      "pnl_pct_live": -0.17,
+      "progression_pct": -5.6
     },
     {
       "ticker": "ANSS",
