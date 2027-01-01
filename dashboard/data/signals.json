@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:58:49.955845+00:00",
+  "generated_at": "2027-01-01T15:31:36.917912+00:00",
   "date": "2027-01-01",
   "stats": {
     "total": 3,
@@ -84,7 +84,7 @@
       "issued_at": "2026-12-31T20:40:38.244404",
       "last_seen": "2026-12-31T22:04:09.404786",
       "current_price": 8.29,
-      "current_price_time": "2027-01-01T01:58:49.955845+00:00",
+      "current_price_time": "2027-01-01T15:31:36.917912+00:00",
       "pnl_pct_live": -1.07,
       "progression_pct": -36.0
     },
@@ -194,7 +194,7 @@
       "issued_at": "2026-12-31T21:12:14.153127",
       "last_seen": "2027-01-01T00:52:22.263888",
       "current_price": 14.53,
-      "current_price_time": "2027-01-01T01:58:49.955845+00:00",
+      "current_price_time": "2027-01-01T15:31:36.917912+00:00",
       "pnl_pct_live": 0.0,
       "progression_pct": 0.0
     },
@@ -228,7 +228,7 @@
       "issued_at": "2026-12-31T15:37:22.276776",
       "last_seen": "2026-12-31T22:04:09.404786",
       "current_price": 54.47,
-      "current_price_time": "2027-01-01T01:58:49.955845+00:00",
+      "current_price_time": "2027-01-01T15:31:36.917912+00:00",
       "pnl_pct_live": 0.37,
       "progression_pct": 8.2
     },
