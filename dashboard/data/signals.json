@@ -1,21 +1,21 @@
 {
-  "generated_at": "2027-01-01T21:35:20.074388",
+  "generated_at": "2027-01-01T21:49:55.888107+00:00",
   "date": "2027-01-01",
   "stats": {
-    "total": 4,
-    "buy_signals": 3,
-    "sell_signals": 1,
+    "total": 0,
+    "buy_signals": 0,
+    "sell_signals": 0,
     "avg_confidence": 0.815,
     "avg_rr": 2.2,
-    "win_rate": 0.5,
-    "active_positions": 4,
-    "daily_pnl": 0.0925
+    "win_rate": 0.481,
+    "active_positions": 0,
+    "daily_pnl": 0.0744
   },
   "eod": {
-    "tp_hit": 25,
-    "sl_hit": 25,
-    "open": 4,
-    "cumulative_pnl": 0.0925
+    "tp_hit": 26,
+    "sl_hit": 28,
+    "open": 0,
+    "cumulative_pnl": 0.0744
   },
   "signals": [
     {
@@ -44,9 +44,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-31T20:40:38.244404",
-      "last_seen": "2027-01-01T20:59:28.256640"
+      "last_seen": "2027-01-01T20:59:28.256640",
+      "current_price": 8.29,
+      "current_price_time": "2027-01-01T21:49:55.888107+00:00",
+      "exit_price": 8.29,
+      "exit_date": "2027-01-01T21:49:55.888107+00:00",
+      "pnl_pct": -1.07,
+      "pnl_pct_live": -1.07
     },
     {
       "ticker": "PLTR",
@@ -74,9 +80,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-31T00:34:52.184969",
-      "last_seen": "2027-01-01T15:58:16.519684"
+      "last_seen": "2027-01-01T15:58:16.519684",
+      "current_price": 210.44,
+      "current_price_time": "2027-01-01T21:49:55.888107+00:00",
+      "exit_price": 210.44,
+      "exit_date": "2027-01-01T21:49:55.888107+00:00",
+      "pnl_pct": -1.11,
+      "pnl_pct_live": -1.11
     },
     {
       "ticker": "TTD",
@@ -104,9 +116,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-31T21:12:14.153127",
-      "last_seen": "2027-01-01T20:59:28.256640"
+      "last_seen": "2027-01-01T20:59:28.256640",
+      "current_price": 14.53,
+      "current_price_time": "2027-01-01T21:49:55.888107+00:00",
+      "exit_price": 14.53,
+      "exit_date": "2027-01-01T21:49:55.888107+00:00",
+      "pnl_pct": 0.0,
+      "pnl_pct_live": 0.0
     },
     {
       "ticker": "PYPL",
@@ -134,9 +152,15 @@
       "news_score": null,
       "top_news_title": null,
       "top_news_url": null,
-      "status": "open",
+      "status": "expired",
       "issued_at": "2026-12-31T15:37:22.276776",
-      "last_seen": "2027-01-01T20:59:28.256640"
+      "last_seen": "2027-01-01T20:59:28.256640",
+      "current_price": 54.47,
+      "current_price_time": "2027-01-01T21:49:55.888107+00:00",
+      "exit_price": 54.47,
+      "exit_date": "2027-01-01T21:49:55.888107+00:00",
+      "pnl_pct": 0.37,
+      "pnl_pct_live": 0.37
     },
     {
       "ticker": "ANSS",
